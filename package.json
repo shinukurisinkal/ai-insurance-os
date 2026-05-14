@@ -1,0 +1,25 @@
+{
+  "name": "ai-insurance-os",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI Insurance Business Operating System — monorepo root",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "database"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:backend": "npm run dev -w backend",
+    "build:frontend": "npm run build -w frontend",
+    "build:backend": "npm run build -w backend",
+    "db:generate": "npm run db:generate -w @ai-insurance-os/database",
+    "db:migrate": "npm run db:migrate -w @ai-insurance-os/database",
+    "db:push": "npm run db:push -w @ai-insurance-os/database",
+    "db:studio": "npm run db:studio -w @ai-insurance-os/database",
+    "lint:frontend": "npm run lint -w frontend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
